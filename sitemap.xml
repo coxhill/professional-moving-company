@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HTML Sitemap - Calgary Pro Movers</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #272727;
+    padding: 20px;
+  }
+  h1 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 30px;
+  }
+  ul {
+    list-style: none;
+    padding-left: 0;
+  }
+  li {
+    margin: 10px 0;
+  }
+  a {
+    color: #007acc;
+    text-decoration: none;
+    font-size: 1.1rem;
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+</style>
+</head>
+<body>
+
+<h1>HTML Sitemap</h1>
+<ul>
+  <!-- Main Sections -->
+  <li><a href="https://professional-moving-company.vercel.app/#affordable-movers-tips">What to Look for in a Professional Moving Company Near You</a></li>
+  <li><a href="https://professional-moving-company.vercel.app/#apartment-moving-costs">Understanding the Importance of Hiring a Professional Moving Company</a></li>
+  <li>
+    <a href="https://professional-moving-company.vercel.app/#affordable-movers-tips-list">Experience, Licensing, Pricing, Reputation & Services</a>
+    <ul>
+      <li><a href="https://professional-moving-company.vercel.app/#affordable-movers-tips-list">Experience and Expertise of Movers</a></li>
+      <li><a href="https://professional-moving-company.vercel.app/#affordable-movers-tips-list">Licensing, Insurance, and Legal Compliance</a></li>
+      <li><a href="https://professional-moving-company.vercel.app/#affordable-movers-tips-list">Transparent Pricing and Estimates</a></li>
+      <li><a href="https://professional-moving-company.vercel.app/#affordable-movers-tips-list">Reputation and Customer Reviews</a></li>
+      <li><a href="https://professional-moving-company.vercel.app/#affordable-movers-tips-list">Services Offered by a Professional Moving Company</a></li>
+      <li><a href="https://professional-moving-company.vercel.app/#affordable-movers-tips-list">Equipment and Technology Use</a></li>
+      <li><a href="https://professional-moving-company.vercel.app/#affordable-movers-tips-list">Availability and Flexibility</a></li>
+      <li><a href="https://professional-moving-company.vercel.app/#affordable-movers-tips-list">Communication and Customer Support</a></li>
+      <li><a href="https://professional-moving-company.vercel.app/#affordable-movers-tips-list">Local Knowledge and Logistics Expertise</a></li>
+      <li><a href="https://professional-moving-company.vercel.app/#affordable-movers-tips-list">Safety Protocols and Risk Management</a></li>
+      <li><a href="https://professional-moving-company.vercel.app/#affordable-movers-tips-list">Why Choose Calgary Professional Movers Inc</a></li>
+    </ul>
+  </li>
+  <li><a href="https://professional-moving-company.vercel.app/#apartment-movers-cost">Conclusion</a></li>
+  <li>
+    <a href="https://professional-moving-company.vercel.app/#faqs">Frequently Asked Questions (FAQs)</a>
+    <ul>
+      <li><a href="https://professional-moving-company.vercel.app/#faqs">How do I verify a moving company is licensed?</a></li>
+      <li><a href="https://professional-moving-company.vercel.app/#faqs">What insurance coverage should movers provide?</a></li>
+      <li><a href="https://professional-moving-company.vercel.app/#faqs">How long does a typical residential move take?</a></li>
+      <li><a href="https://professional-moving-company.vercel.app/#faqs">Can professional movers handle fragile and specialty items?</a></li>
+      <li><a href="https://professional-moving-company.vercel.app/#faqs">Why is local knowledge important in a move?</a></li>
+    </ul>
+  </li>
+  <li><a href="https://professional-moving-company.vercel.app/#contact-section">Visit & Contact Us</a></li>
+  <li><a href="https://professional-moving-company.vercel.app/#testimonials-section">Customer Testimonials</a></li>
+</ul>
+
+</body>
+</html>
